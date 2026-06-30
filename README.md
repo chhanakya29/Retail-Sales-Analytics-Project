@@ -145,11 +145,11 @@ Retail-Sales-Analytics-Project
 
 ### Executive Dashboard
 
-![Executive Dashboard](DashBoard Images/page1.png)
+![Executive Dashboard](DashBoard%20Images/page1.png)
 
-### Customer & Product Dashboard
+### Customer & Product Analytics
 
-![Executive Dashboard](DashBoard Images/page2.png)
+![Customer Dashboard](DashBoard%20Images/page2.png)
 
 ---
 
